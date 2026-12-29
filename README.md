@@ -51,7 +51,14 @@ I'm a Computer Science student passionate about building intelligent application
 
 
 
-### 📌 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/farhad-ali-42abb9352/
-- GitHub: https://github.com/fahdii2134
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/farhad-ali-42abb9352/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/fahdii2134">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
